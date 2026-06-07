@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- 背景 -->
+  <rect width="512" height="512" rx="112" fill="#0a0b0f"/>
+  <!-- 六角形マーク -->
+  <polygon points="256,80 360,140 360,260 256,320 152,260 152,140"
+    fill="none" stroke="#e8b84b" stroke-width="18" stroke-linejoin="round"/>
+  <!-- 中央ドット -->
+  <circle cx="256" cy="200" r="20" fill="#e8b84b"/>
+  <!-- テキスト -->
+  <text x="256" y="420" text-anchor="middle"
+    font-family="'Helvetica Neue', Arial, sans-serif"
+    font-weight="900" font-size="72" letter-spacing="4"
+    fill="#e8b84b">OS</text>
+  <!-- サブテキスト -->
+  <text x="256" y="460" text-anchor="middle"
+    font-family="'Helvetica Neue', Arial, sans-serif"
+    font-weight="500" font-size="30" letter-spacing="8"
+    fill="#565a70">LIFE</text>
+</svg>

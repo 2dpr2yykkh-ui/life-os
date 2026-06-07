@@ -1,0 +1,19 @@
+{
+  "name": "LIFE OS — 人生経営管理",
+  "short_name": "LIFE OS",
+  "description": "今やることだけを見える化する個人プロジェクト管理",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0b0f",
+  "theme_color": "#0a0b0f",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
